@@ -1,0 +1,81 @@
+[
+  [
+    {
+      "name": "Piedra",
+      "description": "Bloque de piedra común",
+      "quantity": 13,
+      "maxStack": 64
+    },
+    {
+      "name": "Espada de diamante",
+      "description": "Arma muy duradera",
+      "quantity": 1,
+      "maxStack": 1
+    },
+    {
+      "name": "Jarabe de Mípalo",
+      "description": "Algo",
+      "quantity": 1,
+      "maxStack": 16
+    },
+    null,
+    {
+      "name": "Antorcha",
+      "description": "Ilumina tu camino",
+      "quantity": 16,
+      "maxStack": 64
+    },
+    null,
+    null,
+    null,
+    null
+  ],
+  [
+    {
+      "name": "Piedra",
+      "description": "Bloque de piedra común",
+      "quantity": 64,
+      "maxStack": 64
+    },
+    {
+      "name": "Manzana",
+      "description": "Restaura hambre",
+      "quantity": 5,
+      "maxStack": 64
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  [
+    null,
+    null,
+    null,
+    {
+      "name": "Pico de hierro",
+      "description": "Herramienta para minar",
+      "quantity": 1,
+      "maxStack": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ]
+]

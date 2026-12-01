@@ -1,4 +1,4 @@
-# Documentación: Inventario de Minecraft en JavaScript
+# Documentación: Inventario de Minecraft en JavaScript V 1.1.0
 
 Este documento explica la función de cada método y bloque de código desarrollado para la simulación del inventario de Minecraft.
 
