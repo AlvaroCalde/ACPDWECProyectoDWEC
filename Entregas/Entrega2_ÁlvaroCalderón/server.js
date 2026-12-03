@@ -4,7 +4,6 @@ import fs from "fs"; // Permite leer y escribir archivos en el disco duro (File 
 import path from "path"; // Ayuda a construir rutas de archivos compatibles con Windows, Mac y Linux
 import { fileURLToPath } from "url"; // Convierte una URL de archivo en una ruta de sistema normal
 
-// En módulos ES6 no existe __dirname por defecto, así que reconstruimos la ruta de la carpeta actual
 const __filename = fileURLToPath(import.meta.url); // Ruta completa de este archivo (server.js)
 const __dirname = path.dirname(__filename); // Ruta de la carpeta donde está guardado server.js
 
