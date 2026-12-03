@@ -24,7 +24,7 @@ Estas funciones no están directamente en el menú, pero ayudan a que las funcio
 *   **`isValidPos(r, c)`**: Recibe una fila y una columna. Devuelve `true` si esos números están dentro de los límites del inventario (0-3 para filas, 0-8 para columnas) y `false` en caso contrario. Evita que el programa falle si el usuario introduce coordenadas fuera del mapa.
 *   **`findItemPositions(itemName)`**: Recorre toda la matriz buscando un nombre de objeto (ignorando si tiene mayúsculas o minúsculas). Devuelve un *Array* lleno de pequeños objetos literales `{ row, col, item }`. Si devuelve un array vacío, significa que el objeto no existe en el inventario.
 
-## 5. Funciones Principales (Opciones del Menú)
+## 5. Funciones Principales (Opciones del Menú) V1.0.0/V1.1.0
 
 ### `showInventory()` (Opción 1)
 Recorre la matriz de 4x9 fila por fila. Para cada fila, va construyendo una cadena de texto comprobando cada columna. Si encuentra `null`, escribe "[ VACÍO ]". Si encuentra un objeto, escribe su nombre y cantidad. Al terminar cada fila, la imprime en la consola.
