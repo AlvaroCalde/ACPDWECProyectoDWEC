@@ -3,7 +3,6 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 
-// En módulos ES6 no existe __dirname por defecto, así que lo reconstruimos
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
