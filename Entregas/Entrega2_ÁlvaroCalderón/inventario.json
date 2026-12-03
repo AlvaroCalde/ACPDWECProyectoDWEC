@@ -12,12 +12,7 @@
       "quantity": 1,
       "maxStack": 1
     },
-    {
-      "name": "Jarabe de Mípalo",
-      "description": "Algo",
-      "quantity": 1,
-      "maxStack": 16
-    },
+    null,
     null,
     {
       "name": "Antorcha",
