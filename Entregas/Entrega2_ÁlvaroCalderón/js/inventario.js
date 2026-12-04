@@ -308,7 +308,7 @@ btnConfirmAdd.addEventListener("click", async () => {
 });
 
 // ==========================================
-// 5. FORMULARIO FLOTANTE: ELIMINAR UNIDADES
+// 5. FORMULARIO FLOTANTE: ELIMINAR UNIDADES  (PARTE OPCIONAL)
 // ==========================================
 
 btnOpenDelete.addEventListener("click", () => {

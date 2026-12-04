@@ -1,4 +1,3 @@
-// Importación de módulos nativos de Node.js (sintaxis ES6)
 import http from "http"; // Permite crear el servidor web y gestionar peticiones/respuestas HTTP
 import fs from "fs"; // Permite leer y escribir archivos en el disco duro (File System)
 import path from "path"; // Ayuda a construir rutas de archivos compatibles con Windows, Mac y Linux

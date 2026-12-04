@@ -3,7 +3,7 @@
     {
       "name": "Piedra",
       "description": "Bloque de piedra común",
-      "quantity": 13,
+      "quantity": 36,
       "maxStack": 64
     },
     {
