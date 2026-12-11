@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Préstamo de material</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <small>2.º DAW · UT04 / DOM</small>
+    <h1>Préstamo de material</h1>
+    <p id="avisoCarga" role="alert"></p>
+    <aside>
+      En catálogo <b id="total">—</b> · En préstamo <b id="prestados">—</b> ·
+      Disponibles <b id="disponibles">—</b>
+    </aside>
+    <main id="catalogo">
+      <section id="imagen">
+        <h2>Imagen</h2>
+        <p class="resumen">—</p>
+        <div class="lista"></div>
+      </section>
+      <section id="sonido">
+        <h2>Sonido</h2>
+        <p class="resumen">—</p>
+        <div class="lista"></div>
+      </section>
+      <section id="luces">
+        <h2>Luces</h2>
+        <p class="resumen">—</p>
+        <div class="lista"></div>
+      </section>
+    </main>
+    <h2>Préstamos activos</h2>
+    <ul id="registro">
+      <li>Sin actualizar</li>
+    </ul>
+    <dialog
+      id="dialogoPrestamo"
+      aria-labelledby="tituloPrestamo"
+      aria-describedby="equipoPrestamo"
+    >
+      <form method="dialog" id="formPrestamo">
+        <h2 id="tituloPrestamo">Prestar material</h2>
+        <p id="equipoPrestamo"></p>
+        <label for="nombrePrestamo">Nombre de quien recibe el material</label>
+        <input
+          id="nombrePrestamo"
+          name="nombre"
+          required
+          pattern=".*\S.*"
+          autofocus
+        />
+        <div class="acciones">
+          <button type="button" id="cancelarPrestamo">Cancelar</button>
+          <button type="submit" value="confirmar">Confirmar préstamo</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

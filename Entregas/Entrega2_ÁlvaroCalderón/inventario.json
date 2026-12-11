@@ -39,7 +39,12 @@
       "maxStack": 64
     },
     null,
-    null,
+    {
+      "name": "Carlos Espí",
+      "description": "La cabra",
+      "quantity": 52,
+      "maxStack": 64
+    },
     null,
     null,
     null,

@@ -1,0 +1,66 @@
+[
+  {
+    "codigo": "C01",
+    "nombre": "Cámara réflex",
+    "seccion": "imagen",
+    "prestadoA": "Alba",
+    "foto": "img/imagen.svg",
+    "url": "fichas.html#C01"
+  },
+  {
+    "codigo": "S01",
+    "nombre": "Micrófono",
+    "seccion": "sonido",
+    "prestadoA": "",
+    "foto": "img/sonido.svg",
+    "url": "fichas.html#S01"
+  },
+  {
+    "codigo": "L01",
+    "nombre": "Foco LED",
+    "seccion": "luces",
+    "prestadoA": "Leo",
+    "foto": "img/luces.svg",
+    "url": "fichas.html#L01"
+  },
+  {
+    "codigo": "C02",
+    "nombre": "Trípode",
+    "seccion": "imagen",
+    "prestadoA": "",
+    "foto": "img/imagen.svg",
+    "url": "fichas.html#C02"
+  },
+  {
+    "codigo": "L02",
+    "nombre": "Aro de luz",
+    "seccion": "luces",
+    "prestadoA": "Inés",
+    "foto": "img/luces.svg",
+    "url": "fichas.html#L02"
+  },
+  {
+    "codigo": "S02",
+    "nombre": "Grabadora",
+    "seccion": "sonido",
+    "prestadoA": "",
+    "foto": "img/sonido.svg",
+    "url": "fichas.html#S02"
+  },
+  {
+    "codigo": "C03",
+    "nombre": "Objetivo",
+    "seccion": "imagen",
+    "prestadoA": "Hugo",
+    "foto": "img/imagen.svg",
+    "url": "fichas.html#C03"
+  },
+  {
+    "codigo": "S03",
+    "nombre": "Auriculares",
+    "seccion": "sonido",
+    "prestadoA": "",
+    "foto": "img/sonido.svg",
+    "url": "fichas.html#S03"
+  }
+]

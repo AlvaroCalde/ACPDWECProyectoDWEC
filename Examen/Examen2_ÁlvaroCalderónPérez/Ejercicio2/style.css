@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f3f5f8;
+  color: #182f46;
+  font: 17px/1.45 system-ui;
+  max-width: 1180px;
+  padding: 32px;
+  margin: auto;
+}
+small,
+b,
+a,
+.disponible .estado,
+.libre .estado {
+  color: #08665d;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 6px 0 12px;
+}
+h3 {
+  font-size: 1.08rem;
+}
+aside {
+  background: #163450;
+  color: white;
+  padding: 18px;
+  border-radius: 12px;
+}
+aside b {
+  color: #8ce5ce;
+}
+main,
+#cancelaciones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+section {
+  padding: 16px;
+  background: #dfe8f1;
+  border-radius: 14px;
+}
+article {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 12px 0;
+  border: 2px solid transparent;
+}
+time,
+.codigo,
+.origen {
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-right: 12px;
+}
+.estado,
+.origen {
+  display: block;
+  margin: 6px 0 0;
+}
+.origen:before {
+  content: "Sala ";
+}
+.cancelada,
+.prestado .estado,
+.completa .estado {
+  color: #9e3c18;
+}
+.cerrada,
+.agotada {
+  background: #f6e1d4;
+}
+.destacada {
+  border-color: #087568;
+  background: #e8fff5;
+}
+.previa {
+  border-left: 6px solid #e3a328;
+}
+.ficha:target {
+  outline: 4px solid #1268b5;
+}
+img {
+  float: right;
+  width: 54px;
+  height: 54px;
+}
+li {
+  padding: 5px;
+}
+
+.ficha button {
+  padding: 6px 12px;
+  border: 1px solid #184672;
+  border-radius: 6px;
+  background: white;
+  color: #184672;
+  font: inherit;
+  cursor: pointer;
+}
+.ficha button:hover,
+.ficha button:focus-visible {
+  background: #184672;
+  color: white;
+}
+
+#dialogoPrestamo {
+  width: min(26rem, 90vw);
+  padding: 1.5rem;
+  color: #182f46;
+  border: 0;
+  border-radius: 12px;
+}
+#dialogoPrestamo::backdrop {
+  background: rgb(18 38 57 / 60%);
+}
+#formPrestamo {
+  display: grid;
+  gap: 0.75rem;
+}
+#formPrestamo h2,
+#formPrestamo p {
+  margin: 0;
+}
+#formPrestamo input {
+  min-width: 0;
+  width: 100%;
+  padding: 0.6rem;
+  font: inherit;
+}
+#formPrestamo .acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+#formPrestamo button {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #184672;
+  border-radius: 6px;
+  background: white;
+  color: #184672;
+  font: inherit;
+  cursor: pointer;
+}
+#formPrestamo button[type="submit"] {
+  background: #184672;
+  color: white;
+}
